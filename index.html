@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Panda</title>
+    <style> 
+
+    /* Reset CSS */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Body Styles */
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+    }
+
+    /* Header Styles */
+    header {
+        background: #fff;
+        padding: 10px 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-links li {
+        list-style: none;
+        margin-left: 20px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+    }
+
+    .nav-links .btn-signup {
+        background: #ff6f61;
+        color: #fff;
+        padding: 5px 10px;
+        border-radius: 5px;
+    }
+
+    /* Hero Section Styles */
+    .hero {
+        background: #f8f8f8;
+        padding: 50px 20px;
+        text-align: center;
+        position: relative;
+    }
+
+    .hero-content {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .search-bar {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .search-bar input {
+        padding: 10px;
+        width: 50%;
+        border: 1px solid #ccc;
+        border-radius: 5px 0 0 5px;
+    }
+
+    .search-bar .btn-locate, .search-bar .btn-find {
+        padding: 10px;
+        border: 1px solid #ccc;
+        background: #ff6f61;
+        color: #fff;
+        cursor: pointer;
+    }
+
+    .search-bar .btn-locate {
+        border-radius: 0;
+    }
+
+    .search-bar .btn-find {
+        border-radius: 0 5px 5px 0;
+    }
+
+    .hero-img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        margin-top: 20px;
+    }
+
+    /* Section Styles */
+    .section {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .section h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .section p {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .btn-get-started {
+        background: #ff6f61;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    /* City Cards Styles */
+    .city-cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .city-card {
+        width: 200px;
+        margin: 10px;
+        text-align: center;
+    }
+
+    .city-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .city-card .city-name {
+        margin-top: 10px;
+        font-size: 18px;
+    }
+
+    /* Business Section Styles */
+    .business {
+        background: url('https://images.unsplash.com/photo-1543946601-0b72b3d645aa?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') no-repeat center center/cover;
+        color: #fff;
+    }
+
+    .business-content {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 20px;
+        border-radius: 10px;
+        display: inline-block;
+    }
+
+    /* FAQ Styles */
+    .faq h4 {
+        font-size: 24px;
+        margin-top: 20px;
+    }
+
+    .faq p {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    /* Footer Styles */
+    footer {
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 10px 20px;
+        margin-top: 20px;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="https://cdn.worldvectorlogo.com/logos/foodpanda-logo.svg" alt="Food Panda Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Log in</a></li>
+                <li><a href="#" class="btn-signup">Sign up</a></li>
+                <li><a href="#">EN <span class="arrow">&#x25BC;</span></a></li>
+                <li><a href="#"><img src="https://images.unsplash.com/photo-1603808033191-92c70ba58b67?ixlib=rb-1.2.1&auto=format&fit=crop&w=20&q=80" alt="Cart"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>It’s the food and groceries you love, delivered</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Your street and street number">
+                <button class="btn-locate">Locate me</button>
+                <button class="btn-find">Find food</button>
+            </div>
+        </div>
+        <img src="https://images.deliveryhero.io/image/foodpanda/homepage/refresh-hero-home-pk.png" alt="Food" class="hero-img">
+    </section>
+
+    <section class="section restaurant">
+        <div class="section-content">
+            <h2>You prepare the food, we handle the rest</h2>
+            <p>List your restaurant or shop on foodpanda</p>
+            <p>Would you like millions of new customers to enjoy your amazing food and groceries? So would we!</p>
+            <p>It's simple: we list your menu and product lists online, help you process orders, pick them up, and deliver them to hungry pandas – in a heartbeat!</p
+            
+            <p>Interested? Let's start our partnership today!</p>
+           
+            <button class="btn-get-started">Get started</button>
+        </div>
+        <img src="https://images.deliveryhero.io/image/foodpanda/home-vendor-pk.jpg?width=2000&height=1280" width="2000" height="640" alt="Restaurant">
+    </section>
+
+    <section class="section cities">
+        <h2>Find us in these cities and many more!</h2>
+        <div class="city-cards">
+            <div class="city-card">
+                <img src="https://media.istockphoto.com/id/535695503/photo/pakistan-monument-islamabad.jpg?s=612x612&w=0&k=20&c=bNqjdf8L-5igcRB89DdMgx0kNOmyeo1J_zzXmoxxl8w=" alt="Islamabad">
+                <div class="city-name">Islamabad</div>
+            </div>
+            <div class="city-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Jinnah_Mausoleum_%28cropped%29.JPG/268px-Jinnah_Mausoleum_%28cropped%29.JPG" alt="Karachi">
+                <div class="city-name">Karachi</div>
+            </div>
+            <div class="city-card">
+                <img src="https://www.shutterstock.com/image-photo/domes-badshahi-mosque-emperor-built-260nw-492232558.jpg" alt="Lahore">
+                <div class="city-name">Lahore</div>
+            </div>
+            <div class="city-card">
+                <img src="https://cometinsure.com/blog/wp-content/uploads/2024/06/9-Worth-Visiting-Places-in-Faisalabad-copy-resized.jpg" alt="Faisalabad">
+                <div class="city-name">Faisalabad</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section business">
+        <div class="business-background">
+            <div class="business-content">
+                <h3>Foodpanda for business</h3>
+                <p>Order lunch or fuel for work-from-home, late nights in the office, corporate events, client meetings, and much more.</p>
+                <button class="btn-get-started">Get started</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section order-info">
+        <h2>Order food and groceries online from the best restaurants and shops on Foodpanda</h2>
+        <p>Are you hungry? Did you have a long and stressful day? Interested in getting a cheesy pizza delivered to your office or looking to avoid the weekly shop? Then Foodpanda is the right destination for you!</p>
+        <p>Foodpanda offers you a long and detailed list of the best restaurants and shops near you to help make your everyday life easier.</p>
+        <h3>What's new?</h3>
+        <ul>
+            <li>Wide variety of restaurants and shops, an abundance of cuisines & products.</li>
+            <li>High-quality delivery service.</li>
+            <li>Live chat feature to give app users instant help when they need it.</li>
+            <li>New: Foodpanda grocery delivery! Discover the best shops, pharmacies, bakeries, and more near you.</li>
+        </ul>
+        <div class="faq">
+            <h4>Frequently Asked Questions</h4>
+            <p><strong>How can I get Foodpanda delivery?</strong></p>
+            <p>To get Foodpanda delivery, simply locate the restaurants and shops near you by typing in your address, browse through a variety of restaurants and cuisines, check menus and prices, choose your dishes and add them to the basket. Now you only need to checkout and make the payment. Soon your delicious food will arrive at your doorstep!</p>
+            <p><strong>Which takeout restaurants open now near me?</strong></p>
+            <p>You can check which takeout restaurants are open now near you by simply typing your address in the location bar on Foodpanda and pressing search. You will see all the available restaurants and shops that deliver to your area.</p>
+            <p><strong>Does Foodpanda deliver 24 hours?</strong></p>
+            <p>Yes, Foodpanda in Pakistan delivers 24 hours. However, many restaurants may be unavailable for a late-night delivery. Please check which places in Pakistan deliver to you within 24 hours by using your address. You can also order groceries 24 hours a day via Pandamart.</p>
+            <p><strong>Can you pay cash for Foodpanda?</strong></p>
+            <p>Yes, you can pay cash on delivery for Foodpanda in Pakistan.</p>
+            <p><strong>How can I pay Foodpanda online?</strong></p>
+            <p>You can pay via credit card, debit card, or through other online payment methods available in your area.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Food Panda. All rights reserved.</p>
+    </footer>
+</body>
+</html>
